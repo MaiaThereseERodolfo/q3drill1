@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Basic Calculator display</title>
+	<style>
+		body{
+		}
+	</style>
+	
+</head>
+<body>
+	<div class="box" id="output"></div>
+	<script>
+		//Array
+		let addnums = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+
+		//String
+		let ans = 3;
+
+		//Array
+		let subnums = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+
+		//Number
+		let Sans = 3;
+
+		//Array
+		let multnums = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+
+		//Number
+		let Mans = 3;
+
+		//Array
+		let divnums = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+
+		//Number
+		let Dans = 3;
+
+		document.getElementById("output").innerHTML =
+		"<h1>Basic calculator display</h1>" + "<h2>Addition</h2>" +
+		(addnums[0]) + "+" + (addnums[1]) + "=" + ans + "<br>" +
+		"<h2>Subtraction</h2>" + 
+		(subnums[9]) + "-" + (subnums[6]) + "=" + Sans + "<br>" +
+		"<h2>multiplication</h2>" + 
+		(multnums[0]) + "*" + (multnums[2]) + "=" + Mans + "<br>" +
+		"<h2>Division</h2>" + 
+		(divnums[8]) + "/" + (divnums[2]) + "=" + Dans + "<br>"
+
+	</script>
+
+</body>
+</html>
